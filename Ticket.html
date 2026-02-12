@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ticketing</title>
+    <meta charset="UTF-8">
+    <meta name="Viewport" content="width-device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Ticket.css">
+</head>
+<body>
+    <div class="Ticket">
+    <h2>Welcome to Mcdonald's, How can we help you?</h2>
+    <form action="" method="POST">
+        <h4>Nama Lengkap:</h4>
+        <textarea name="Nama" placeholder="Jeffrey Einstein"></textarea> <br><br>
+
+        <h4>Email:</h4>
+        <textarea name="Email" placeholder="Einstein@gmail.com"></textarea> <br><br>
+
+        <h4>No. Handphone:</h4>
+        <textarea name="Contact" placeholder="0812345678910"></textarea> <br><br>
+
+        <h4>Unit yang terkendala:</h4>
+        <textarea name="Subject" placeholder="Iphone 20 Ulra Max"></textarea> <br><br>
+        
+        <div class="message">
+        <h4>Kendala Unit:</h4>
+        <textarea name="Description" placeholder="Jelaskan kendala yang anda alami"></textarea> <br><br>
+        </div>
+    </form>
+    <form action="Attachment.php" method="POST" enctype="multipart/form-data">
+        Choose the file to describe your problem: <br><br>
+        <input type="file" name="MyFile"><br><br>
+        <input type="submit" name="upload" value="Upload File"><br>
+        <input type="Submit">
+    </form>
+    </div>
+</body>
+</html>
